@@ -1,0 +1,198 @@
+/* Стили витрины (подключаются после site.css). */
+.marketplace-page{--market-max:1240px}.market-header{position:fixed;backdrop-filter:blur(18px);width:100%;padding:0 max(24px,calc((100% - var(--market-max))/2));transform:none;left:0}.market-header .nav-account{min-height:39px;padding:0 16px;border:1px solid #777a80;background:transparent;color:#d1d3d7;text-transform:uppercase;font-size:10.5px;letter-spacing:1px;cursor:pointer;font-weight:600}.market-hero{min-height:780px;padding:160px max(24px,calc((100% - var(--market-max))/2)) 80px;display:grid;grid-template-columns:1.25fr .75fr;gap:80px;align-items:end;position:relative;overflow:hidden;background:radial-gradient(circle at 78% 32%,#3a3f4955 0,transparent 28%),linear-gradient(125deg,#090a0c,#13161b)}.market-hero:after{content:"";position:absolute;right:-180px;top:100px;width:650px;height:650px;border:1px solid #ffffff12;border-radius:50%;box-shadow:0 0 0 90px #ffffff06,0 0 0 180px #ffffff03}.market-hero-copy,.market-metrics{position:relative;z-index:2}.market-hero h1{margin:22px 0 28px}.market-hero .lead{max-width:720px}.free-period{margin:20px 0 0;color:#8f939b;font-size:11.5px;text-transform:uppercase;letter-spacing:1.1px;font-weight:600}.free-period b{color:#d21725;margin-right:9px}.market-metrics{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:#0b0d10c9}.market-metrics article{min-height:125px;padding:24px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}.market-metrics b{font:500 17px Unbounded;color:#b7bac0}.market-metrics span{max-width:120px;color:#7e838b;font-size:10.5px;line-height:1.5;text-transform:uppercase;letter-spacing:1px;font-weight:600}.market-section,.seller-section{width:min(var(--market-max),calc(100% - 48px));margin:auto;padding:110px 0}.market-title{display:grid;grid-template-columns:1.2fr .8fr;align-items:end;gap:70px;margin-bottom:50px}.market-title h2,.market-cta h2{font-size:clamp(34px,4.4vw,62px);line-height:1.1;margin-top:22px}.market-title>p{color:#858991;font-size:12px;line-height:1.8;margin:0}.market-filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:25px}.market-filters label{min-height:78px;padding:12px 15px;background:#101216;display:flex;flex-direction:column;gap:8px}.market-filters label>span{color:#6f747c;font-size:9.5px;text-transform:uppercase;letter-spacing:1.3px;font-weight:600}.market-filters input,.market-filters select{width:100%;padding:0;border:0;background:transparent;color:#c9cbd0;outline:0;font-size:12px}.market-filters select option{background:#111317}.filter-reset{padding:0 20px;background:#171a1f;border:0;color:#92969d;text-transform:uppercase;font-size:9.5px;letter-spacing:1px;cursor:pointer;font-weight:600}.market-toolbar{display:flex;justify-content:space-between;align-items:center;margin:22px 0;color:#737880;font-size:11.5px;font-weight:600}.market-toolbar div{display:flex}.market-toolbar button{width:38px;height:34px;border:1px solid #373b42;background:transparent;color:#686d75;cursor:pointer}.market-toolbar button.active{border-color:#7b8088;color:#d0d2d6}.bike-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.bike-grid.list{grid-template-columns:1fr}.bike-card{position:relative;border:1px solid var(--line);background:#111317;overflow:hidden;transition:transform .25s,border-color .25s}.bike-card:hover{transform:translateY(-3px);border-color:#4b4f57}.bike-grid.list .bike-card{display:grid;grid-template-columns:320px 1fr}.bike-art{height:220px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 55% 45%,#373c45,transparent 43%),linear-gradient(145deg,#181b20,#0a0b0d)}.bike-art:before{content:"";width:62%;height:34%;border:2px solid #8a8f98;border-radius:55% 42% 48% 38%;transform:skewX(-15deg);opacity:.28}.bike-art strong{position:absolute;font:600 clamp(24px,3vw,38px) Unbounded;color:#ffffff08}.model-status{position:absolute;left:12px;top:12px;padding:6px 8px;border:1px solid #4a4e56;background:#111419cf;color:#8f949c;text-transform:uppercase;font-size:8.5px;letter-spacing:.8px;font-weight:600}.favorite{position:absolute;right:12px;top:12px;width:36px;height:36px;border:1px solid #4a4e56;background:#111419cf;color:#8f949c;cursor:pointer}.favorite.on{color:#ee4754;border-color:#854047}.bike-body{padding:23px}.bike-body small{color:#d13c48;text-transform:uppercase;letter-spacing:1.2px;font-size:9.5px;font-weight:600}.bike-body h3{font:500 17px/1.4 Unbounded;margin:8px 0 15px}.bike-specs{display:flex;gap:7px;flex-wrap:wrap}.bike-specs span{padding:6px 8px;border:1px solid #343840;color:#858a92;font-size:9.5px;font-weight:600}.bike-card-actions{display:flex;justify-content:space-between;align-items:center;margin-top:22px;border-top:1px solid var(--line);padding-top:16px}.bike-card-actions span{color:#727780;font-size:10.5px;font-weight:600}.bike-card-actions button{border:0;background:transparent;color:#bcc0c6;cursor:pointer;font-size:11.5px;font-weight:600}.market-empty{display:none;padding:80px;text-align:center;border:1px solid var(--line);color:#737880}.seller-section{border-top:1px solid var(--line)}.seller-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.seller-grid article{position:relative;min-height:300px;padding:35px;background:#111317}.seller-grid small{color:#d7434f;text-transform:uppercase;letter-spacing:1px;font-size:9.5px;font-weight:600}.seller-grid h3{font:500 19px Unbounded;margin:70px 0 18px}.seller-grid p{max-width:330px;color:#858a92;line-height:1.7;font-size:12px}.seller-grid article>b{position:absolute;right:28px;bottom:25px;color:#3a3e45;font:500 28px Unbounded}.market-cta{padding:110px max(24px,calc((100% - var(--market-max))/2));display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:end;background:#111318;border-top:1px solid var(--line)}.market-cta>div:last-child p{max-width:560px;margin:0 0 28px;color:#90949b;font-size:13px;line-height:1.8}.market-dialog{width:min(720px,calc(100% - 32px));max-height:calc(100vh - 40px);overflow:auto;padding:38px;background:#111419;color:#c9ccd1;border:1px solid #3d4149}.market-dialog::backdrop{background:#050607df;backdrop-filter:blur(5px)}.dialog-close{position:absolute;top:14px;right:17px;border:0;background:transparent;color:#9ca1a9;font-size:28px;cursor:pointer}.dialog-kicker{color:#777c84;text-transform:uppercase;letter-spacing:1.5px;font-size:9.5px;font-weight:600}.market-dialog h2{font-size:clamp(27px,4vw,43px);margin:18px 0 12px}.market-dialog p{color:#8e939b;line-height:1.7;font-size:12px}.auth-tabs{display:flex;border-bottom:1px solid var(--line);margin:25px 0}.auth-tabs button{padding:14px 0;margin-right:25px;border:0;border-bottom:2px solid transparent;background:transparent;color:#777c84;cursor:pointer}.auth-tabs button.active{border-color:var(--red);color:#d0d2d6}.market-form{display:grid;gap:15px}.market-form label{display:grid;gap:7px;color:#737880;text-transform:uppercase;letter-spacing:1px;font-size:9.5px;font-weight:600}.market-form input,.market-form select,.market-form textarea{min-height:48px;padding:12px 14px;border:1px solid #3b3f47;background:#15181d;color:#d0d2d6;outline:0}.market-form textarea{min-height:110px;resize:vertical}.market-form input:focus,.market-form select:focus,.market-form textarea:focus{border-color:#747982}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form-hint,.launch-badge{padding:13px 15px;background:#191216;border-left:2px solid var(--red);color:#a99094;font-size:10px;line-height:1.6}.cabinet-nav{display:flex;gap:8px;flex-wrap:wrap;margin:25px 0}.cabinet-nav button{padding:9px 12px;border:1px solid #393d44;background:transparent;color:#8c9199;font-size:10.5px;cursor:pointer;font-weight:600}.cabinet-nav button.active{border-color:#858a92;color:#d1d3d7}.cabinet-card{padding:20px;border:1px solid var(--line);background:#15181d}.cabinet-card strong{font:500 17px Unbounded}.listing-steps{display:flex;gap:8px;margin:23px 0}.listing-steps i{height:3px;flex:1;background:#30343b}.listing-steps i.active{background:var(--red)}.publish-policy{display:grid;grid-template-columns:1fr 1fr;gap:10px}.publish-policy article{padding:17px;border:1px solid var(--line)}.publish-policy b{display:block;margin-bottom:7px;font:500 12px Unbounded}.publish-policy span{color:#7e838b;font-size:11.5px;font-weight:600}.photo-drop{min-height:135px;border:1px dashed #4b5058;display:grid;place-items:center;text-align:center;color:#7f848c;font-size:12.5px;font-weight:600}.nav-account.authenticated:before{content:"●";color:#43a96b;margin-right:7px}html[data-theme="light"] .market-header{background:#e4e4e4df}html[data-theme="light"] .market-header .nav-account{color:#2a2a2a;border-color:#838383}html[data-theme="light"] .market-hero{background:radial-gradient(circle at 78% 32%,#c4c4c4 0,transparent 28%),linear-gradient(125deg,#dbdbdb,#e4e4e4)}html[data-theme="light"] .market-metrics,html[data-theme="light"] .market-filters label{background:#dadada}html[data-theme="light"] .market-filters input,html[data-theme="light"] .market-filters select{color:#282828}html[data-theme="light"] .market-filters select option{background:#e4e4e4}html[data-theme="light"] .bike-card,html[data-theme="light"] .seller-grid article{background:#dadada}html[data-theme="light"] .bike-art{background:radial-gradient(circle at 55% 45%,#c2c2c2,transparent 43%),linear-gradient(145deg,#d4d4d4,#e0e0e0)}html[data-theme="light"] .model-status,html[data-theme="light"] .favorite{background:#dcdcdcd9;color:#393939}html[data-theme="light"] .market-cta{background:#d4d4d4}html[data-theme="light"] .market-dialog{background:#e4e4e4;color:#222222}html[data-theme="light"] .market-dialog::backdrop{background:#dcdcdcdf}html[data-theme="light"] .market-form input,html[data-theme="light"] .market-form select,html[data-theme="light"] .market-form textarea,html[data-theme="light"] .cabinet-card{background:#dadada;color:#222222}.marketplace-page footer{margin-top:0}@media(max-width:1080px){.market-hero{grid-template-columns:1fr;gap:45px}.market-metrics{max-width:620px}.market-filters{grid-template-columns:2fr 1fr 1fr}.filter-reset{min-height:55px}.bike-grid{grid-template-columns:1fr 1fr}}@media(max-width:900px){.market-header{padding:0 16px}.market-header nav{top:82px}.market-title,.market-cta{grid-template-columns:1fr;gap:28px}.seller-grid{grid-template-columns:1fr}.seller-grid article{min-height:230px}.bike-grid.list .bike-card{grid-template-columns:260px 1fr}}@media(max-width:600px){.market-hero{min-height:auto;padding:130px 16px 60px}.market-hero h1{font-size:42px}.market-metrics article{min-height:105px;padding:17px}.market-section,.seller-section{width:calc(100% - 32px);padding:75px 0}.market-filters{grid-template-columns:1fr}.bike-grid,.bike-grid.list{grid-template-columns:1fr}.bike-grid.list .bike-card{display:block}.market-title{margin-bottom:32px}.market-cta{padding:75px 16px}.form-row,.publish-policy{grid-template-columns:1fr}.market-dialog{padding:30px 20px}.marketplace-page footer{padding-bottom:35px}}
+/* Alignment and registration controls shared with the corporate home page. */
+.marketplace-page{--market-max:var(--max)}
+.market-header{left:50%;width:min(var(--max),calc(100% - 48px));padding:0;transform:translateX(-50%)}
+.market-hero h1 em,.market-title h2 em,.market-cta h2 em{font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit}
+.contact-choice{display:grid;grid-template-columns:1fr 1fr;gap:1px;padding:1px;background:var(--line)}
+.contact-choice button{min-height:42px;border:0;background:#111419;color:#7f848c;text-transform:uppercase;font-size:9.5px;letter-spacing:1px;cursor:pointer;font-weight:600}
+.contact-choice button.active{background:#242830;color:#d2d4d8}
+.phone-control{display:grid;grid-template-columns:58px 1fr;border:1px solid #3b3f47;background:#15181d}
+.phone-control:focus-within{border-color:#747982}
+.phone-prefix{display:grid;place-items:center;border-right:1px solid #3b3f47;color:#d0d2d6;font-size:13px}
+.market-form .phone-control input{border:0;background:transparent}
+html[data-theme="light"] .contact-choice button{background:#d6d6d6;color:#434343}
+html[data-theme="light"] .contact-choice button.active{background:#c7c7c7;color:#222222}
+html[data-theme="light"] .phone-control{background:#dadada;border-color:#a6a6a6}
+html[data-theme="light"] .phone-prefix{color:#222222;border-color:#a6a6a6}
+@media(max-width:900px){.market-header{width:calc(100% - 32px);padding:0}}
+
+/* ===== Доработки витрины: шапка, вход, пагинация ===== */
+.marketplace-page{--market-max:var(--max)}
+.market-header{left:0;width:100%;max-width:none;padding-left:max(24px,calc((100% - var(--max))/2));padding-right:max(24px,calc((100% - var(--max))/2));transform:none}
+.market-hero h1 em,.market-title h2 em,.market-cta h2 em{font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit}
+.contact-choice{display:grid;grid-template-columns:1fr 1fr;gap:1px;padding:1px;background:var(--line)}
+.contact-choice button{min-height:42px;border:0;background:#111419;color:#7f848c;text-transform:uppercase;font-size:9.5px;letter-spacing:1px;cursor:pointer;font-weight:600}
+.contact-choice button.active{background:#242830;color:#d2d4d8}
+.phone-control{display:grid;grid-template-columns:58px 1fr;border:1px solid #3b3f47;background:#15181d}
+.phone-control:focus-within{border-color:#747982}
+.phone-prefix{display:grid;place-items:center;border-right:1px solid #3b3f47;color:#d0d2d6;font-size:13px}
+.market-form .phone-control input{border:0;background:transparent}
+html[data-theme="light"] .contact-choice button{background:#d6d6d6;color:#434343}
+html[data-theme="light"] .contact-choice button.active{background:#c7c7c7;color:#222222}
+html[data-theme="light"] .phone-control{background:#dadada;border-color:#a6a6a6}
+html[data-theme="light"] .phone-prefix{color:#222222;border-color:#a6a6a6}
+@media(max-width:900px){.market-header{width:100%;padding-left:16px;padding-right:16px}}
+.market-hero{background:linear-gradient(90deg,#090a0cf5 0%,#090a0cd9 36%,#090a0c78 64%,#090a0c28 100%),linear-gradient(0deg,#090a0ce8 0%,transparent 42%),image-set(url('assets/classifieds-hero.avif') type('image/avif'),url('assets/classifieds-hero.webp') type('image/webp'),url('assets/classifieds-hero.jpg') type('image/jpeg')) 64% center/cover no-repeat!important}
+html[data-theme="light"] .market-hero{background:linear-gradient(90deg,#dbdbdbfa 0%,#dbdbdbd9 36%,#dbdbdb66 64%,#dbdbdb14 100%),linear-gradient(0deg,#dbdbdbdb 0%,transparent 42%),image-set(url('assets/classifieds-hero.avif') type('image/avif'),url('assets/classifieds-hero.webp') type('image/webp'),url('assets/classifieds-hero.jpg') type('image/jpeg')) 64% center/cover no-repeat!important}
+html[data-theme="light"] .market-header{background:#e4e4e4f2!important}
+html[data-theme="light"] .market-header nav>a,html[data-theme="light"] .market-header .nav-account,html[data-theme="light"] .market-header .theme-toggle{color:#0c0c0c!important}
+@media(max-width:600px){.market-hero{background-position:69% center!important}.market-hero:before{content:"";position:absolute;inset:0;background:#090a0c2b;pointer-events:none}.market-hero-copy,.market-metrics{position:relative;z-index:2}}
+.metrics-strip{position:relative;z-index:3;width:min(var(--market-max),calc(100% - 48px));margin:0 auto;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--bg);border-top:0}
+.metrics-strip article{min-height:112px;padding:22px 24px}
+@media(max-width:600px){.metrics-strip{width:100%;grid-template-columns:repeat(4,minmax(0,1fr))}.metrics-strip article{min-height:98px;padding:13px 9px}.metrics-strip b{font-size:13px}.metrics-strip span{font-size:8px;letter-spacing:.45px;line-height:1.45;font-weight:600}}
+.catalog-navigation{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:24px 0;color:#777c84;font-size:10.5px;text-transform:uppercase;letter-spacing:1px;font-weight:600}
+.catalog-navigation label{display:flex;align-items:center;gap:10px}
+.catalog-navigation select{min-width:58px;height:38px;padding:0 10px;border:1px solid #3b3f47;background:#111419;color:#c9cbd0;outline:0}
+.pagination{display:flex;align-items:center;gap:6px}
+.pagination button{min-width:38px;height:38px;padding:0 10px;border:1px solid #373b42;background:transparent;color:#858a92;cursor:pointer}
+.pagination button:hover:not(:disabled),.pagination button.active{border-color:#a4a8af;color:#e0e2e5}
+.pagination button.active{background:#1b1e23}
+.pagination button:disabled{opacity:.28;cursor:default}
+.page-summary{min-width:90px}
+html[data-theme="light"] .catalog-navigation select{background:#dadada;color:#222222;border-color:#a6a6a6}
+html[data-theme="light"] .pagination button{color:#393939;border-color:#a6a6a6}
+html[data-theme="light"] .pagination button.active{background:#cecece;color:#282828;border-color:#7e7e7e}
+@media(max-width:600px){.catalog-navigation{align-items:flex-start;flex-direction:column}.catalog-navigation-bottom{margin-top:30px}.pagination{width:100%;justify-content:space-between;gap:3px}.pagination button{min-width:34px;height:36px;padding:0 7px}.page-summary{order:2}}
+
+/* ===== Объявления на витрине ===== */
+.listing-filters{grid-template-columns:1.6fr repeat(4,1fr) auto}
+.market-toolbar .button{min-height:38px;padding:0 16px}
+.listing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.listing-card{border:1px solid var(--line);background:#111317;cursor:pointer;transition:transform .25s,border-color .25s}
+.listing-card:hover,.listing-card:focus-visible{transform:translateY(-3px);border-color:#4b4f57;outline:0}
+.listing-photo{position:relative;aspect-ratio:4/3;background:#191c21;overflow:hidden}
+.listing-photo img{width:100%;height:100%;object-fit:cover}
+.listing-photo .favorite{position:absolute;top:12px;right:12px}
+.listing-demo{position:absolute;right:12px;bottom:12px;padding:3px 8px;background:#160e10e6;border:1px dashed #a0444d;color:#ff8a94;font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.listing-body{padding:18px 20px 20px}
+.listing-body small{color:#80858d;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.listing-body h3{font:500 15px Unbounded;line-height:1.4;margin:10px 0 12px}
+.listing-price{margin:14px 0 0;font:600 20px Unbounded;color:#e6e7ea}
+.listing-price small{font:600 11.5px Manrope,Arial,sans-serif;color:#9a9ea5;text-transform:uppercase;letter-spacing:.06em}
+.listing-price.big{font-size:28px;margin:18px 0 10px}
+.listing-view{width:min(900px,calc(100% - 32px))}
+.listing-gallery{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;margin:16px 0}
+.listing-gallery img{flex:0 0 min(100%,520px);aspect-ratio:4/3;object-fit:cover;scroll-snap-align:start}
+.listing-specs{display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px;margin:16px 0;border-top:1px solid var(--line)}
+.listing-specs div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+.listing-specs dt{color:#80858d}.listing-specs dd{margin:0;color:#d6d8db;text-align:right}
+.listing-desc{white-space:pre-line;font-size:13px!important}
+.listing-seller{display:grid;gap:4px;padding:16px;border:1px solid var(--line);margin-top:16px}
+.listing-seller b{font:500 14px Unbounded;color:#e0e2e5}.listing-seller span{color:#9a9ea5;font-size:12px}
+.listing-meta{color:#6f747c!important;font-size:11.5px!important;margin-top:14px;font-weight:600}
+.market-empty a,.form-hint a{color:inherit;text-decoration:underline}
+#listings .form-hint{margin-bottom:18px}
+html[data-theme="light"] .listing-card{background:#dadada}
+html[data-theme="light"] .listing-photo{background:#d2d2d2}
+html[data-theme="light"] .listing-price,html[data-theme="light"] .listing-seller b,html[data-theme="light"] .listing-specs dd{color:#282828}
+html[data-theme="light"] .listing-body small,html[data-theme="light"] .listing-specs dt{color:#393939}
+@media(max-width:1080px){.listing-filters{grid-template-columns:1fr 1fr 1fr}.listing-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.listing-filters{grid-template-columns:1fr 1fr}.listing-filters .search-field{grid-column:1/-1}.listing-grid{grid-template-columns:1fr}.listing-specs{grid-template-columns:1fr}.market-toolbar{flex-wrap:wrap;gap:10px}}
+.listing-view .cab-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.listing-view .cab-error{color:#ff8a94;font-size:12px;min-height:1em;margin:0}
+.listing-gallery img{max-height:420px;width:auto;flex:0 0 auto;max-width:100%}
+
+/* ===== Техника Takuhakobu ===== */
+.listing-card.own{border-color:#6b3b40;box-shadow:inset 0 2px 0 var(--red)}
+.listing-card.own .listing-body small{color:#e4707a}
+.own-badge{position:absolute;left:12px;top:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:5px 9px;background:#090a0ce6;border:1px solid var(--red);color:#fff;font:600 10.5px Manrope,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em}
+.own-badge:before{content:"";width:6px;height:6px;background:var(--red);border-radius:50%}
+.own-badge.static{position:static}
+.own-strip{margin:0 0 26px;padding:22px;border:1px solid #6b3b40;background:linear-gradient(135deg,#1a0f11,#0f1013 60%)}
+.own-strip-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:18px}
+.own-strip-head h3{font:500 20px Unbounded;margin:12px 0 6px}
+.own-strip-head p{color:#a5a9af;font-size:12px;margin:0}
+.own-strip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+html[data-theme="light"] .own-strip{background:linear-gradient(135deg,#e2e2e2,#e0e0e0 60%);border-color:#d9a5ab}
+html[data-theme="light"] .own-strip-head p{color:#333333}
+html[data-theme="light"] .listing-card.own .listing-body small{color:#a4232f}
+@media(max-width:1080px){.own-strip-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.own-strip-grid{grid-template-columns:1fr}.own-strip{padding:16px}}
+/* Статус техники на карточке: в наличии / в пути / в Японии, комиссия */
+.listing-photo .stock-badge{position:absolute;left:12px;top:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:5px 9px;background:#090a0ce6;border:1px solid #3a3e45;color:#fff;font:600 10.5px Manrope,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em}
+.listing-photo .stock-badge:before{content:"";width:6px;height:6px;border-radius:50%;background:#5fbf6e}
+.listing-photo .stock-badge.s-transit:before{background:#e0a630}.listing-photo .stock-badge.s-japan:before{background:#7d8590}
+.listing-photo .stock-badge.s-commission{top:40px}.listing-photo .stock-badge.s-commission:before{background:var(--red)}
+.listing-card.own .stock-badge{border-color:var(--red)}
+.listing-price s{margin-left:6px;color:#80858d;font-size:.72em;font-weight:400}
+.fav-link{margin-left:auto;margin-right:14px;color:#b3b5ba;font-size:12px}.fav-link b{color:var(--red)}.fav-link.on{color:#fff}
+
+/* плашки источника: частник, салон, наш склад, в пути */
+.source-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.source-chip{min-height:36px;padding:8px 15px;border:1px solid var(--line);border-radius:999px;background:transparent;color:#8d9098;font:600 12.5px/1 Manrope,Arial,sans-serif;letter-spacing:.6px;cursor:pointer;transition:.18s}
+.source-chip:hover{color:#d0d2d6;border-color:#4b4f57}
+.source-chip.on{background:#f2f2f3;border-color:#f2f2f3;color:#101216}
+html[data-theme="light"] .source-chip{color:#303030}
+html[data-theme="light"] .source-chip:hover{color:#161616;border-color:#9a9a9a}
+html[data-theme="light"] .source-chip.on{background:#161616;border-color:#161616;color:#efefef}
+@media(max-width:600px){.source-chips{gap:6px;margin-bottom:14px}.source-chip{padding:7px 12px;font-size:11.5px;font-weight:600}}
+
+/* Под объявлением: другие предложения продавца и похожие */
+.related-title{margin:34px 0 14px;font-size:1.05rem}
+.related-grid{margin-bottom:6px}
+@media(max-width:700px){.related-grid{grid-template-columns:1fr}}
+
+/* Видео в объявлении */
+.listing-videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:14px 0}
+.listing-videos video{width:100%;aspect-ratio:16/9;background:#000;display:block}
+.listing-videos figcaption{font-size:.8rem;opacity:.7;margin-top:6px}
+.stock-badge.s-video{left:auto;right:10px;bottom:10px;top:auto;background:rgba(9,10,12,.78);color:#fff}
+
+/* v23: карточки объявлений — как на главной (lot-card) */
+.lot-card{display:flex;flex-direction:column;border:1px solid var(--line);background:#111317}
+.lot-photo{position:relative;aspect-ratio:4/3;overflow:hidden;background:#191c21}
+.lot-photo img{width:100%;height:100%;object-fit:cover}
+.lot-badge{position:absolute;left:10px;top:10px;padding:4px 8px;background:#090a0ce6;border:1px solid #4a4e56;color:#e3e4e7;font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.lot-badge.sold{border-color:#2f6b45;color:#68c58c}.lot-badge.unsold{color:#9a9ea5}.lot-badge.upcoming{border-color:var(--red);color:#fff}
+.lot-photo .listing-demo{position:absolute;right:10px;bottom:10px;padding:3px 8px;background:#160e10e6;border:1px dashed #a0444d;color:#ff8a94;font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.lot-body{display:flex;flex-direction:column;flex:1;padding:16px}
+.lot-body small{color:#80858d;font-size:11.5px;line-height:1.5;font-weight:600}
+.lot-body h3{font:500 14px Unbounded;line-height:1.4;margin:8px 0 12px}
+.lot-specs{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin:0;background:var(--line);border:1px solid var(--line)}
+.lot-specs div{padding:7px 8px;background:#0f1114}
+.lot-specs dt{color:#6f747c;font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.lot-specs dd{margin:3px 0 0;color:#d6d8db;font-size:12px}
+.lot-price{margin:14px 0}
+.lot-price b{display:block;font:600 18px Unbounded;color:#e6e7ea}
+.lot-price small{color:#80858d;font-size:12.5px;font-weight:600}
+html[data-theme="light"] .lot-card{background:#dbdbdb}
+html[data-theme="light"] .lot-badge{background:#e4e4e4e6;color:#282828}
+html[data-theme="light"] .lot-badge.upcoming{color:#282828}
+.lot-card{position:relative;color:inherit;transition:border-color .2s;cursor:pointer}
+.lot-card:hover{border-color:#4b4f57}
+.lot-card.own{border-color:#6b3b40;box-shadow:inset 0 2px 0 var(--red)}
+.lot-card.own .lot-body small{color:#e4707a}
+.lot-photo .favorite{position:absolute;top:10px;right:10px;z-index:2}
+.lot-photo .listing-demo{z-index:2}
+.listing-grid{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1200px){.listing-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.listing-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.listing-grid{grid-template-columns:1fr}}
+
+/* фильтры, которых нет у выбранного типа объявлений (мото, авто, запчасти) */
+.listing-filters [hidden]{display:none!important}
+
+/* у автомобилей и запчастей значения характеристик длиннее — показываем по две в ряд */
+.lot-card[data-kind-card="car"] .lot-specs,.lot-card[data-kind-card="part"] .lot-specs{grid-template-columns:repeat(2,1fr)}
+
+/* страница лота: аукционный лист и замечания инспектора */
+.lot-sheet-img{margin:0 0 18px}
+.lot-sheet-img img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.lot-sheet-img figcaption{margin-top:6px;opacity:.65;font-size:12px}
+.lot-notes{margin:0 0 18px;padding:16px 18px;border:1px solid var(--line)}
+.lot-notes h3{margin:0 0 6px;font-size:15px}
+.lot-notes p{margin:0;opacity:.85;line-height:1.5}
+/* Объявление: мелкий текст крупнее примерно в 1,3 раза (характеристики 12→16, описание 13→17, продавец 12→16, подписи 11,5→15).
+   Те же размеры — на странице лота аукциона (pages.css, #lot-page) */
+#bike-content .listing-specs div{font-size:16px}
+#bike-content .listing-desc{font-size:17px!important;line-height:1.55}
+#bike-content .listing-seller span,#bike-content .listing-contact span{font-size:16px}
+#bike-content .listing-meta{font-size:15px!important}
+#bike-content .listing-price small{font-size:15px}
+#bike-content .listing-contact{margin-top:8px}
+#bike-content .listing-phone{font:600 20px Unbounded,Manrope,sans-serif;color:inherit;text-decoration:none;display:block;margin-bottom:4px}
+@media(max-width:600px){#bike-content .listing-specs div{font-size:14px}#bike-content .listing-desc{font-size:15px!important}#bike-content .listing-seller span{font-size:14px}#bike-content .listing-meta{font-size:13.5px!important}}
+.stock-badge.s-track{left:10px;right:auto;bottom:10px;top:auto;background:var(--red);border-color:var(--red);color:#fff}.stock-badge.s-track:before{display:none}
+.salon-link{color:inherit;text-decoration:underline;text-underline-offset:3px}.salon-link:hover{color:var(--red)}
+.cab-logo img{width:80px;height:80px;object-fit:contain;background:#fff}

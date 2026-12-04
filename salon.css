@@ -1,0 +1,13 @@
+/* Салоны: список и страница салона */
+.salon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;margin-bottom:22px}
+.salon-card{display:flex;align-items:center;gap:16px;padding:18px;border:1px solid var(--line);background:var(--panel);color:inherit;text-decoration:none;transition:border-color .2s}
+.salon-card:hover,.salon-card:focus-visible{border-color:var(--red)}
+.salon-card>span:last-child{min-width:0}.salon-card b{display:block;font-size:16px;line-height:1.3;overflow-wrap:anywhere}.salon-card small{display:block;margin-top:4px;color:var(--muted);font-size:13px}
+.salon-logo{flex:none;display:grid;place-items:center;width:68px;height:68px;border:1px solid var(--line);font:600 24px Unbounded,Manrope,sans-serif;overflow:hidden}
+.salon-logo img{width:100%;height:100%;object-fit:contain;background:#fff}
+.salon-head{display:flex;align-items:flex-start;gap:24px;margin-bottom:30px}.salon-head .salon-logo{width:112px;height:112px;font-size:38px}
+.salon-head dl{display:flex;flex-wrap:wrap;gap:14px 34px;margin:0}.salon-head dt{color:var(--muted);font-size:12.5px}.salon-head dd{margin:4px 0 0;font-size:15px}
+.salon-head p{max-width:760px;margin:18px 0 0;font-size:15px;line-height:1.6;white-space:pre-line}
+.salon-more{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+#salon-list{margin-bottom:26px}#salon-list:empty{display:none}
+@media(max-width:600px){.salon-head{flex-direction:column;gap:16px}.salon-head .salon-logo{width:80px;height:80px;font-size:28px}}
